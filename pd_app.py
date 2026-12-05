@@ -1221,9 +1221,9 @@ def _finish_screen(show_log: bool) -> None:
     html(f"""<div style="text-align:center;margin-top:12vh">
       <h1 class="pd-h1">Session Complete</h1>
       <p class="pd-sub">Thank you for participating.</p>
-      <p class="pd-sub">The following code gives you Karma that can be used to get free research participants at SurveySwap.io. \n 
-      Go to: https://surveyswap.io/sr/LTPU-V8M3-NOSR \n
-      Or enter the code manually: LTPU-V8M3-NOSR</p>
+      <p class="pd-sub">The following code gives you Karma that can be used to get free research participants at SurveySwap.io.<br>
+      Go to: <a href="https://surveyswap.io/sr/LTPU-V8M3-NOSR" target="_blank">https://surveyswap.io/sr/LTPU-V8M3-NOSR</a><br>
+      Or enter the code manually: <b>LTPU-V8M3-NOSR</b></p>
       <div class="pd-bal you" style="display:inline-flex;flex:none;padding:18px 36px;text-align:left">
         <div class="pd-coin" style="width:56px;height:56px;font-size:1.6rem">€</div>
         <div>
